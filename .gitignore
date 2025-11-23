@@ -1,0 +1,14 @@
+# Dependencies (The heavy junk)
+node_modules/
+*/node_modules/
+
+# Secrets (Your passwords)
+.env
+
+# Build files
+build/
+dist/
+
+# Mac/Windows system files
+.DS_Store
+Thumbs.db
