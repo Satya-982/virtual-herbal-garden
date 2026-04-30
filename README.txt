@@ -1,89 +1,99 @@
-🌿 Virtual Herbal Garden - SIH 2024
+# 🌿 Virtual Herbal Garden — SIH 2024
 
-Problem Statement
+An **AI & AR-powered virtual herbal garden** developed for Smart India Hackathon 2024. Explore medicinal plants, learn their properties, and interact with them in an immersive augmented reality experience.
 
-ID: SIH1555 (Ministry of AYUSH)
+---
 
-Title: Create a Virtual Herbal Garden that provides an interactive, educational, and immersive experience to users, showcasing the diverse range of medicinal plants used in AYUSH.
+## 🌟 Features
 
-🚀 Our Solution
+- 🌱 **Virtual Plant Explorer** — Browse a curated library of medicinal and herbal plants
+- 🔍 **AI Plant Recognition** — Identify plants from descriptions or images
+- 📱 **AR Experience** — View plants in augmented reality
+- 💊 **Medicinal Info** — Detailed information on uses, benefits, and precautions
+- 🎓 **Educational Tool** — Designed for students, researchers, and herbal enthusiasts
 
-We have built a Full-Stack Web Application that brings the herbal garden to your home.
-Unlike static websites, our solution features:
+---
 
-Interactive 3D Models: Users can rotate and zoom into plants (Tulsi, Bamboo, Aloe Vera) to identify them.
+## 🛠️ Tech Stack
 
-Offline Capability: A unique "Local Loading Engine" ensures the app works even without internet.
+| Layer | Technology |
+|-------|------------|
+| Frontend | JavaScript, HTML, CSS |
+| AR Integration | AR.js / WebAR |
+| AI Features | Plant recognition & search |
+| Data | Herbal plant knowledge base |
 
-🤖 Dr. Herbal AI: An integrated AI Chatbot that answers queries about medicinal uses instantly.
+---
 
-📱 AR Integration: QR codes allow users to project the plants into their real-world environment using their phones.
+## 📁 Project Structure
 
-Virtual Tour: An interactive map view for a gamified exploration experience.
-
-🛠️ Tech Stack
-
-Frontend: React.js, CSS3 (Custom Green Theme)
-
-Backend: Node.js, Express.js
-
-Database: MongoDB Atlas (Cloud)
-
-3D Engine: Google Model Viewer (WebXR)
-
-AI: Custom Logic / Gemini API Integration
-
-Tools: Axios, Mongoose, FileSystem (fs)
-
-📂 Project Structure
-
+```
 virtual-herbal-garden/
 │
-├── backend/             # Server & Database Logic
-│   ├── models/          # Database Schemas (Plant.js)
-│   ├── routes/          # API Routes (plantRoutes.js)
-│   └── server.js        # Main Server Entry Point
-│
-├── frontend/            # React UI & 3D Viewer
-│   ├── public/          # Static Files & 3D Models (.glb)
-│   └── src/             # React Components (App.js)
-│
-├── get_bamboo.js        # Automation Script for downloading assets
-└── README.md            # You are here!
+├── index.html          # Main entry point
+├── src/
+│   ├── plants.js       # Plant data and logic
+│   ├── ar.js           # AR integration
+│   └── ui.js           # UI interactions
+├── assets/
+│   ├── images/         # Plant images
+│   └── models/         # 3D/AR models
+├── styles/
+│   └── main.css
+└── README.md
+```
 
+---
 
-⚡ How to Run Locally
+## 🚀 Getting Started
 
-1. Start the Backend Server
+```bash
+# Clone the repository
+git clone https://github.com/Satya-982/virtual-herbal-garden.git
+cd virtual-herbal-garden
 
-cd backend
-npx nodemon server.js
+# Open in browser (no build step needed)
+open index.html
+```
 
+Or deploy directly to GitHub Pages / Netlify.
 
-(Wait for "✅ MongoDB Connected")
+---
 
-2. Start the Frontend Website
+## 🌍 Use Case
 
-cd frontend
-npm start
+Developed as part of **Smart India Hackathon 2024** to digitize and preserve India's traditional herbal knowledge. Aimed at making medicinal plant information accessible to rural communities, AYUSH practitioners, and students.
 
+---
 
-(The app will open at http://localhost:3000)
+## 📸 Demo
 
-🌟 Key Features to Demo
+> *(Add screenshots of the AR view and plant explorer UI here)*
 
-The Grid: Show the beautiful cards with 3D plants.
+---
 
-The Map: Click "Virtual Tour" to see the interactive garden map.
+## 🏆 Hackathon
 
-The Bot: Open "Dr. Herbal" and ask "What is Tulsi used for?"
+Built for **Smart India Hackathon (SIH) 2024**
 
-The Magic: Delete a plant and re-add it using the offline file /Bamboo.glb.
+---
 
-👥 Team Members
+## 🔮 Future Enhancements
 
-[Your Name] - Full Stack Developer
+- [ ] Voice-guided plant tours
+- [ ] AI-based symptom → herb recommendation
+- [ ] Multilingual support (Hindi, Telugu)
+- [ ] Mobile app version
 
-[Member 2] - UI/UX
+---
 
-[Member 3] - Research & Data
+## 🙋 Author
+
+**Satya Marrivada**  
+M.Tech AIML | [GitHub](https://github.com/Satya-982)
+
+---
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
